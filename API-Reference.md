@@ -11,3 +11,10 @@
 * HookMultiByteToWideChar
 * HookWideCharToMultiByte
 * HookWinExec
+
+## AttachFunctions
+Attach all functions
+
+## DetachFunctions
+Detach all functions
+
