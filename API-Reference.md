@@ -4,3 +4,10 @@
 
 * AttachFunctions
 * DetachFunctions
+* HookMessageBoxA
+* HookGetACP
+* HookGetOEMCP
+* HookSendMessageA
+* HookMultiByteToWideChar
+* HookWideCharToMultiByte
+* HookWinExec
