@@ -6,14 +6,9 @@ LR could detect the type of execute file to run the 32-bit or 64-bit application
 
 This technical overview of Locale_Remulator is divided into six sections:
 
-*LRCommonLibrary
-
-*LREditor
-
-*LRHook
-
-*LRHookFunc
-
-*LRProc
-
-*LRSubMenus
+* LRCommonLibrary
+* LREditor
+* LRHook
+* LRHookFunc
+* LRProc
+* LRSubMenus
