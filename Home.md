@@ -1,38 +1,13 @@
-# Locale Remulator
+# Locale_Remulator Overview
 
-[![license](https://img.shields.io/github/license/InWILL/Locale_Remulator.svg)](https://www.gnu.org/licenses/lgpl-3.0.en.html)
+Locale_Remulator is an application to play non-unicode games in different locale with current environment. The initial purpose is to play MmapleStory-JP which has become 64-bit in January 2022, but Locale-Emulator doesn't support 64-bit, it means I have to start a new project. LR will keep the first time to support MapleStory-JP until one day I leave this game. 
 
-类似于Locale Emulator，但是没有64位，所以基于MinHook重新实现了一个，外围部分参照了LE的代码。
-最主要的原因是日服MapleStory要实装64位了。
-wiki在做了在做了（咕咕咕······
+LR could detect the type of execute file to run the 32-bit or 64-bit application. So you could use LR to play galgames and run other non-unicode applications. 
 
-System Region and Language Simulator.
-The project is similar with Locale-Emulator, but which don't support 64-bit application. So I base on Minhook to start a new project.
-The most important reason is that Japan MapleStory will become 64-bit.
-
-## Getting Started
-
-### Prerequisites
-
-* [.NET Framework 4.7.2 or higher](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472)
-
-## Install
-
-Run `register.bat` to register right-click menu.
-
-## Uninstall
-
-Run `unregister.bat` to remove right-click menu.
-
-## Usage
-
-Select a `*.exe` application and right click, there will show a section named "Locale Remulator x64", and choose what config you want.
-
-## Built With
-
-* [MinHook](https://github.com/TsudaKageyu/minhook) - Used to hook unicode function
-* [SharpShell](https://github.com/dwmkerr/sharpshell) - Used to generate right-click menu
-
-## License
-
-This project is licensed under the LGPL-3.0 License - see the [LICENSE](LICENSE) file for details
+This technical overview of Locale_Remulator is divided into six sections:
+*LRCommonLibrary
+*LREditor
+*LRHook
+*LRHookFunc
+*LRProc
+*LRSubMenus
