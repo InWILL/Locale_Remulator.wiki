@@ -5,9 +5,15 @@ Locale_Remulator is an application to play non-unicode games in different locale
 LR could detect the type of execute file to run the 32-bit or 64-bit application. So you could use LR to play galgames and run other non-unicode applications. 
 
 This technical overview of Locale_Remulator is divided into six sections:
+
 *LRCommonLibrary
+
 *LREditor
+
 *LRHook
+
 *LRHookFunc
+
 *LRProc
+
 *LRSubMenus
