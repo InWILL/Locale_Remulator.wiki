@@ -13,7 +13,13 @@ int WINAPI HookMultiByteToWideChar(
 )
 {
 	CodePage = (CodePage >= CP_UTF7) ? CodePage : settings.CodePage;
-	return OriginalMultiByteToWideChar(CodePage, dwFlags, lpMultiByteStr, cbMultiByte, lpWideCharStr, cchWideChar);
+	return OriginalMultiByteToWideChar(
+		CodePage, 
+		dwFlags, 
+		lpMultiByteStr, 
+		cbMultiByte, 
+		lpWideCharStr, 
+		cchWideChar);
 }
 ```
 
