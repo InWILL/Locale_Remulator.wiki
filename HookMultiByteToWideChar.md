@@ -1,4 +1,4 @@
-Maps a UTF-16 (wide character) string to a new character string and **set specified CodePage**. The new character string is not necessarily from a multibyte character set.
+Maps a character string to a UTF-16 (wide character) string and **set specified CodePage**. The character string is not necessarily from a multibyte character set.
 
 # Syntax
 
