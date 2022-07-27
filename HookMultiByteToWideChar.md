@@ -25,4 +25,4 @@ int WINAPI HookMultiByteToWideChar(
 
 # Reference
 
-[WideCharToMultiByte function](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-widechartomultibyte)
+[MultiByteToWideChar function](https://docs.microsoft.com/en-us/windows/win32/api/stringapiset/nf-stringapiset-multibytetowidechar)
